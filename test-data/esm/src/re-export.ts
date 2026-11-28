@@ -1,4 +1,4 @@
-export { ifCovered as abs } from "./if-else/if-covered";
+export { ifCovered as abs } from "./if-else/if-covered.js";
 
 export function localAbs(x: number): number {
     if (x > 0) {
