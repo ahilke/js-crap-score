@@ -8,12 +8,16 @@ on:
 jobs:
     build:
         runs-on: ubuntu-latest
+        permissions:
+            contents: read
         steps:
             - name: Checkout
-              uses: actions/checkout@v6
+              uses: actions/checkout@v7.0.1
+              with:
+                  persist-credentials: false
 
             - name: Setup Node
-              uses: actions/setup-node@v6
+              uses: actions/setup-node@v7.1.0
               with:
                   node-version-file: ./.nvmrc
                   cache: npm
@@ -31,7 +35,7 @@ jobs:
               run: npm run start -- -- ./coverage/coverage-final.json --html
 
             - name: Upload Pages Artifact
-              uses: actions/upload-pages-artifact@v3
+              uses: actions/upload-pages-artifact@v5.0.0
               with:
                   path: ./crap-report/html
     deploy:
@@ -51,4 +55,4 @@ jobs:
         steps:
             - name: Deploy to GitHub Pages
               id: deployment
-              uses: actions/deploy-pages@v4
+              uses: actions/deploy-pages@v5.0.1

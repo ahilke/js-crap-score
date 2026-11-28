@@ -15,4 +15,4 @@ See also [test-data/README.md](test-data/README.md).
 
 1. Bump the version in `package.json` and `package-lock.json` via `npm version <major|minor|patch>`.
 2. Update [CHANGELOG.md](./CHANGELOG.md) for any user-facing changes. This project loosely follows the guidelines from [keepachangelog.com](https://keepachangelog.com/) and [Common Changelog](https://github.com/vweevers/common-changelog).
-3. On `main`, create a release in GitHub using the version as title and the changelog as description. A new npm version will be published automatically.
+3. On `main`, create a release in GitHub using the version (e.g. `1.2.3`) as title and the changelog as description. A new npm version will be published automatically.

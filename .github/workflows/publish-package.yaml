@@ -5,27 +5,30 @@ on:
         tags:
             - "[0-9]+.[0-9]+.[0-9]+"
 
-permissions:
-    id-token: write # Required for OIDC
-    contents: read
-
 jobs:
     test:
         uses: ./.github/workflows/test.yaml
+        permissions:
+            contents: read
 
     npm-publish:
         needs: test
         runs-on: ubuntu-latest
+        permissions:
+            contents: read
+            id-token: write # Required for OIDC
         steps:
             - name: Checkout
-              uses: actions/checkout@v6
+              uses: actions/checkout@v7.0.1
+              with:
+                  persist-credentials: false
 
             - name: Setup Node
-              uses: actions/setup-node@v6
+              uses: actions/setup-node@v7.1.0
               with:
                   registry-url: https://registry.npmjs.org
                   node-version-file: ./.nvmrc
-                  cache: npm
+                  package-manager-cache: false # avoid cache poisoning, see https://docs.npmjs.com/trusted-publishers/#github-actions-configuration
 
             - name: Install NPM Packages
               run: npm ci
