@@ -5,17 +5,18 @@ on:
         tags:
             - "[0-9]+.[0-9]+.[0-9]+"
 
-permissions:
-    id-token: write # Required for OIDC
-    contents: read
-
 jobs:
     test:
         uses: ./.github/workflows/test.yaml
+        permissions:
+            contents: read
 
     npm-publish:
         needs: test
         runs-on: ubuntu-latest
+        permissions:
+            contents: read
+            id-token: write # Required for OIDC
         steps:
             - name: Checkout
               uses: actions/checkout@v6
