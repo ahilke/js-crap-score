@@ -53,8 +53,8 @@
         "@typescript-eslint/parser": "^7.13.1",
         "@typescript-eslint/utils": "^7.13.1",
         "eslint": "^8.53.0",
-        "handlebars": "^4.7.8",
-        "lodash-es": "^4.17.21",
+        "handlebars": "^4.7.10",
+        "lodash-es": "^4.18.1",
         "nest-commander": "^3.13.0",
         "reflect-metadata": "^0.2.2",
         "rxjs": "^7.8.1"
