@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 (Unreleased)
+
+### Removed
+
+-   Dropped support for Node versions below 22.
+
 ## [1.2.1](https://github.com/ahilke/js-crap-score/releases/tag/1.2.1) - 2026-04-24
 
 ### Changed
