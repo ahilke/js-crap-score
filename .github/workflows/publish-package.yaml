@@ -26,7 +26,7 @@ jobs:
               with:
                   registry-url: https://registry.npmjs.org
                   node-version-file: ./.nvmrc
-                  cache: npm
+                  package-manager-cache: false # avoid cache poisoning, see https://docs.npmjs.com/trusted-publishers/#github-actions-configuration
 
             - name: Install NPM Packages
               run: npm ci
