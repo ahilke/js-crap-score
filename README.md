@@ -4,14 +4,14 @@
 
 Use CRAP to estimate and visualize the change risk of your JS/TS project.
 
--   [Example](#example)
--   [What is CRAP?](#what-is-crap)
--   [How to Use](#how-to-use)
-    -   [Jest Reporter](#jest-reporter)
-    -   [CLI](#cli)
-    -   [API](#api)
-    -   [istanbul JSON Coverage Report](#istanbul-json-coverage-report)
--   [Contributing](#contributing)
+- [Example](#example)
+- [What is CRAP?](#what-is-crap)
+- [How to Use](#how-to-use)
+    - [Jest Reporter](#jest-reporter)
+    - [CLI](#cli)
+    - [API](#api)
+    - [istanbul JSON Coverage Report](#istanbul-json-coverage-report)
+- [Contributing](#contributing)
 
 ## Example
 
@@ -31,9 +31,9 @@ This package provides multiple ways to generate and collect information about co
 
 Usage Options:
 
--   run it together with your tests by adding it to your [jest configuration](#jest-reporter)
--   run it from the [command line](#cli)
--   integrate it into your [own program](#api)
+- run it together with your tests by adding it to your [jest configuration](#jest-reporter)
+- run it from the [command line](#cli)
+- integrate it into your [own program](#api)
 
 ### Jest Reporter
 
