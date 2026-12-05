@@ -42,7 +42,7 @@ export async function getCrapReport({
     htmlReportDir,
     log,
 }: CrapReportOptions): Promise<CrapReport> {
-    const app = await NestFactory.create(CrapModule, { logger: [] });
+    const app = await NestFactory.createApplicationContext(CrapModule, { logger: [] });
 
     const configService = app.get(ConfigService);
     configService.setJsonReportFile(jsonReportFile);
