@@ -67,6 +67,6 @@
         "prettier": "^3.10.2",
         "ts-jest": "^29.4.15",
         "ts-node": "^10.9.2",
-        "typescript": "5.4"
+        "typescript": "7.0"
     }
 }
